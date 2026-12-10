@@ -23,6 +23,15 @@ With `Yuow`, you can build a truly isolated domain model.
 npm install yuow
 ```
 
+Database libraries are optional peer dependencies, so install only the one you use:
+
+```
+npm install knex           # for yuow/knex
+npm install @prisma/client # for yuow/prisma
+```
+
+`yuow/core` needs neither of them.
+
 `Yuow` supports [Knex](https://knexjs.org/) out of the box, but you can [integrate with any other database driver or ORM](#engine).
 In order to get started, you should implement [Repository](#repository) for each of your models.
 

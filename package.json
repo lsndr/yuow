@@ -55,7 +55,15 @@
   },
   "peerDependencies": {
     "@prisma/client": "^7.0.0",
-    "knex": "^0.95.0 || ^1.0.0 || ^2.0.0"
+    "knex": "^0.95.0 || ^1.0.0 || ^2.0.0 || ^3.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@prisma/client": {
+      "optional": true
+    },
+    "knex": {
+      "optional": true
+    }
   },
   "devDependencies": {
     "@commitlint/cli": "^20.3.0",
@@ -74,6 +82,7 @@
     "eslint-import-resolver-typescript": "^4.3.5",
     "eslint-plugin-import-x": "^4.12.2",
     "husky": "^9.1.6",
+    "knex": "^3.3.0",
     "lint-staged": "^17.0.8",
     "prettier": "^3.0.0",
     "prisma": "^7.8.0",
